@@ -2,7 +2,7 @@ MesNotes2I
 
 Application Android légère pour consulter ses notes, suivre sa moyenne en temps réel et afficher ses résultats directement sur l'écran d'accueil.
 
-[Télécharger la dernière version (.apk)](https://github.com/VOTRE-PSEUDO/MesNotes/releases/latest/download/MesNotes.apk)
+[Télécharger la dernière version (.apk)](https://github.com/florentftz/MesNotes2I/releases/latest/download/Moyenn.apk)
 
 ---
 
